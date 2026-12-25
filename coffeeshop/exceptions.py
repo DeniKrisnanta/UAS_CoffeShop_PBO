@@ -56,3 +56,34 @@ class PembayaranKurangError(CoffeeShopError):
         super().__init__(
             f"Uang {rupiah(dibayar)} kurang dari total {rupiah(total)} "
             f"(kurang {rupiah(self.kekurangan)})", "AB-09")
+
+
+# ---------- baru di UAS: berkaitan dengan basis data ----------
+
+class KodeDuplikatError(CoffeeShopError):
+    """AB-11: kode menu harus unik."""
+
+    def __init__(self, kode):
+        self.kode = kode
+        super().__init__(f"Kode menu '{kode}' sudah dipakai", "AB-11")
+
+
+class DataMasihDipakaiError(CoffeeShopError):
+    """AB-12: data yang tercatat di pesanan tidak boleh dihapus."""
+
+    def __init__(self, nama_data):
+        self.nama_data = nama_data
+        super().__init__(
+            f"{nama_data} tidak bisa dihapus karena tercatat di pesanan", "AB-12")
+
+
+class DataTidakDitemukanError(CoffeeShopError):
+    """Pelanggan atau pesanan dengan nomor tersebut tidak ada."""
+
+    def __init__(self, nama_data):
+        self.nama_data = nama_data
+        super().__init__(f"{nama_data} tidak ditemukan")
+
+
+class DatabaseError(CoffeeShopError):
+    """Gangguan teknis basis data, misalnya file terkunci atau rusak."""
