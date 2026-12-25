@@ -421,12 +421,15 @@ Setiap branch digabung ke `main` lewat pull request.
 Kebutuhan: Python 3.10 atau lebih baru.
 
 ```bash
-git clone https://github.com/GANTI-USERNAME/GANTI-NAMA-REPO.git
-cd GANTI-NAMA-REPO
+git clone https://github.com/DeniKrisnanta/UAS_CoffeShop_PBO
+cd UAS_CoffeShop_PBO
 
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 source .venv/bin/activate       # macOS / Linux
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass 
+.venv\Scripts\activate    #opsional, jika keamanan powershell memblokir file script
 
 pip install -r requirements.txt
 ```
