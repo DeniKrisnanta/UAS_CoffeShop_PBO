@@ -407,13 +407,12 @@ Input yang tidak sesuai aturan, misalnya harga 0 atau jumlah 25, memakai `ValueE
 
 ## Pembagian Tugas
 
-<!-- WAJIB DIISI sesuai yang benar-benar dikerjakan tiap anggota, lalu hapus baris ini. -->
 
 | Anggota | Tugas | Branch |
 |---|---|---|
-| **Eka** | _isi di sini_ | _isi di sini_ |
-| **Bintang** | _isi di sini_ | _isi di sini_ |
-| **Deni** | _isi di sini_ | _isi di sini_ |
+| **Eka** | membuat service (menu, pelanggan, pesanan), membuat model (makanan, minuman, menu_item), membuat testing| membuat-testing-dan-dokumentasi, membuat-service, up-model, nambahin-model-validasi-&-poin-mixin |
+| **Bintang** | membuat model (pelanggan, member, item_pesanan, init) & membuat database dan data contoh | membuat-repository,membuat-database-&-data-contoh, membuat-model-pelanggan,member,item-pesanan-&-init,  |
+| **Deni** | membuat 4 exception baru (KodeDuplikatError, DataMasihDipakaiError, DataTidakDitemukanError, DatabaseError), membuat tampilan UI | _isi benerin-posisi-file-service, buat-tampilan, exception, projek-setup |
 
 Setiap branch digabung ke `main` lewat pull request.
 
